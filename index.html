@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Alwin Stuit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            padding: 2rem 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #111;
+        }
+
+        .title {
+            font-size: 1.2rem;
+            color: #666;
+            font-weight: 400;
+        }
+
+        .about {
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .portfolio-sections {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .portfolio-section {
+            text-align: center;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: #111;
+            margin-bottom: 1.5rem;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            color: #007bff;
+            text-decoration: none;
+            padding: 0.8rem 2rem;
+            border: 1px solid #007bff;
+            border-radius: 6px;
+            display: inline-block;
+            margin: 0.5rem;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            font-weight: 500;
+            min-width: 200px;
+        }
+
+        .btn:hover {
+            background-color: #007bff;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+        }
+
+        .description {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .footer {
+            padding: 2rem 0;
+            text-align: center;
+            border-top: 1px solid #eee;
+            margin-top: 3rem;
+        }
+
+        .footer p {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #999;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+            
+            .header {
+                padding: 1rem 0;
+                margin-bottom: 2rem;
+            }
+            
+            .name {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .btn {
+                min-width: 180px;
+                padding: 0.7rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="name">Portfolio Alwin Stuit</h1>
+            <p class="title">Graphic Designer & CRO Specialist</p>
+        </header>
+
+        <main>
+            <section class="about">
+                <p>A collection of some of my work during my time at Leads.io. Where I was responsible for creating branding books for all Leads owned websites, creating 20+ marketing images weekly, creating UI/UX design work with CRO team and much more.</p>
+            </section>
+
+            <div class="portfolio-sections">
+                <!-- Infographics Section -->
+                <div class="portfolio-section">
+                    <h2 class="section-title">Infographics</h2>
+                    <p class="description">View my infographic designs</p>
+                    <div class="button-container">
+                        <a href="https://drive.google.com/drive/folders/1d2sxgLCNE2_lujc-nXUejXicOsVaoWit" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fas fa-images"></i> View Infographics
+                        </a>
+                    </div>
+                </div>
+
+                <!-- CRO UX/UI Section -->
+                <div class="portfolio-section">
+                    <h2 class="section-title">CRO UX/UI</h2>
+                    <p class="description">View successful A/B tests and designs</p>
+                    <div class="button-container">
+                        <a href="https://www.figma.com/design/zkRRgrqn2Ub6qV5CK2GQmY/Gevonden?node-id=0-1&p=f&t=9xoyoiyBTOcErmjY-0" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fas fa-pencil-ruler"></i> Figma Design
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1d2sxgLCNE2_lujc-nXUejXicOsVaoWit" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fas fa-folder"></i> Google Drive
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Email Design Section -->
+                <div class="portfolio-section">
+                    <h2 class="section-title">Email Design</h2>
+                    <p class="description">View my email designs</p>
+                    <div class="button-container">
+                        <a href="https://drive.google.com/drive/folders/1d2sxgLCNE2_lujc-nXUejXicOsVaoWit" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fas fa-envelope"></i> View Emails
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Style guides Section -->
+                <div class="portfolio-section">
+                    <h2 class="section-title">Style guides</h2>
+                    <p class="description">View 3 of my style guides</p>
+                    <div class="button-container">
+                        <a href="https://drive.google.com/drive/folders/14yT2lmqjEJp03MU10VcVCRgpdSlGMhkR" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fas fa-palette"></i> Style guides
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Case study Section -->
+                <div class="portfolio-section">
+                    <h2 class="section-title">Case study</h2>
+                    <p class="description">View my case study</p>
+                    <div class="button-container">
+                        <a href="https://www.figma.com/design/NO4uVc3t1zCX5OC9IlhOTm/Case-marveltest?t=RJivkFPJpVY66ymk-0" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fas fa-search"></i> Case study
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <p>Disclaimer: due to financial struggles at Leads.io and the whole organic team being let go, my departure was very sudden. This collection of my work is made by files found by my old manager, and is missing a lot of my biggest projects.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
